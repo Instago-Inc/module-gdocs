@@ -1,0 +1,17 @@
+{
+  "name": "@instago/gdocs",
+  "version": "1.0.1",
+  "description": "Module gdocs",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "gdocs"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}

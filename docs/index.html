@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>gdocs Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/gdocs - V8 module</h1>
+      <p class="intro">Create, read, and export Google Docs content from within an Instago workflow. This module keeps the surface area small so you can focus on the document you care about without wiring lots of glue.</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <h1>module/gdocs - V8 module</h1>
+<p>Create, read, and export Google Docs content from within an Instago workflow. This module keeps the surface area small so you can focus on the document you care about without wiring lots of glue.</p>
+<p>Pair it with your existing Google OAuth setup and call it wherever a lightweight Docs helper makes a flow easier to read. Learn more about the platform at https://instago.ai.</p>
+<h2>Technical reference</h2>
+<p>Exports:</p>
+<ul>
+<li><code>info({ docId, scope? })</code></li>
+<li><code>cat({ docId, maxBytes?, scope? })</code></li>
+<li><code>create({ title, scope? })</code></li>
+<li><code>copy({ docId, title?, driveScope? })</code></li>
+<li><code>exportDoc({ docId, format, outPath, driveScope? })</code></li>
+</ul>
+<p>Usage:</p>
+<pre class="code"><code>
+const gdocs = require(&#x27;gdocs@latest&#x27;);
+</code></pre>
+<p>Configuration:</p>
+<ul>
+<li>No module-specific env keys are required or optional in <code>env.json</code>.</li>
+<li>OAuth tokens are obtained via <code>gauth@latest</code>; ensure it is configured before calling this module.</li>
+</ul>
+<p>Examples:</p>
+<pre class="code"><code>
+const gdocs = require(&#x27;gdocs@latest&#x27;);
+
+await gdocs.info({ docId: &#x27;abc123&#x27; });
+await gdocs.cat({ docId: &#x27;abc123&#x27;, maxBytes: 5000 });
+await gdocs.create({ title: &#x27;Weekly Notes&#x27; });
+await gdocs.copy({ docId: &#x27;abc123&#x27;, title: &#x27;Copy of Weekly Notes&#x27; });
+await gdocs.exportDoc({ docId: &#x27;abc123&#x27;, format: &#x27;pdf&#x27;, outPath: &#x27;exports/weekly-notes.pdf&#x27; });
+</code></pre>
+<p>Notes:</p>
+<ul>
+<li><code>scope</code> defaults to the Docs scope; <code>driveScope</code> defaults to <code>drive</code> for copy and <code>drive.readonly</code> for export.</li>
+<li>Supported export formats: <code>pdf</code>, <code>docx</code>, <code>txt</code>, <code>html</code>.</li>
+<li><code>cat</code> returns plain text extracted from the document body.</li>
+</ul>
+      </div>
+      
+    </main>
+  </body>
+</html>
