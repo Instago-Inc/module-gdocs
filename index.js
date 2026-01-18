@@ -1,4 +1,4 @@
-// Google Docs helper using gauth@1.0.0 and Docs API.
+// Google Docs helper using gauth@latest and Docs API.
 //
 // API (selected):
 // - info({ docId, scope? })
@@ -8,10 +8,10 @@
 // - exportDoc({ docId, format, outPath, driveScope? })
 
 (function() {
-  const httpx = require('http@1.0.0');
-  const auth = require('auth@1.0.0');
-  const gauth = require('gauth@1.0.0');
-  const b64 = require('b64@1.0.0');
+  const httpx = require('http@latest');
+  const auth = require('auth@latest');
+  const gauth = require('gauth@latest');
+  const b64 = require('b64@latest');
 
   const DOCS_BASE = 'https://docs.googleapis.com/v1';
   const DRIVE_BASE = 'https://www.googleapis.com/drive/v3';

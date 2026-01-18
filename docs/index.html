@@ -59,13 +59,13 @@
   <body>
     <main>
       <h1>module/gdocs - V8 module</h1>
-      <p class="intro">Create, read, and export Google Docs content from within an Instago workflow. This module keeps the surface area small so you can focus on the document you care about without wiring lots of glue.</p>
+      <p class="intro">Keep Google Docs close to your workflows with a small, focused helper that can read, create, copy, and export documents when you need them.</p>
       <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
       <div class="section">
         <h2>Technical reference</h2>
         <h1>module/gdocs - V8 module</h1>
-<p>Create, read, and export Google Docs content from within an Instago workflow. This module keeps the surface area small so you can focus on the document you care about without wiring lots of glue.</p>
-<p>Pair it with your existing Google OAuth setup and call it wherever a lightweight Docs helper makes a flow easier to read. Learn more about the platform at https://instago.ai.</p>
+<p>Keep Google Docs close to your workflows with a small, focused helper that can read, create, copy, and export documents when you need them.</p>
+<p>Use it wherever a flow needs to touch Docs without extra ceremony. Learn more at https://instago.ai.</p>
 <h2>Technical reference</h2>
 <p>Exports:</p>
 <ul>
@@ -81,8 +81,8 @@ const gdocs = require(&#x27;gdocs@latest&#x27;);
 </code></pre>
 <p>Configuration:</p>
 <ul>
-<li>No module-specific env keys are required or optional in <code>env.json</code>.</li>
-<li>OAuth tokens are obtained via <code>gauth@latest</code>; ensure it is configured before calling this module.</li>
+<li><code>env.json</code> defines no required or optional keys for this module.</li>
+<li>OAuth tokens are obtained via <code>gauth@latest</code>; configure it before calling these helpers.</li>
 </ul>
 <p>Examples:</p>
 <pre class="code"><code>
@@ -101,7 +101,15 @@ await gdocs.exportDoc({ docId: &#x27;abc123&#x27;, format: &#x27;pdf&#x27;, outP
 <li><code>cat</code> returns plain text extracted from the document body.</li>
 </ul>
       </div>
-      
+      <div class="section">
+  <h2>Changelog</h2>
+  <h2>v1.0.1 - Polished release for the gdocs module</h2>
+<p>Prepared the gdocs module for distribution with refreshed metadata and clearer release notes so the package is easier to find and consume.</p>
+<h3>Changed</h3>
+<ul>
+<li>Updated package metadata and release notes to reflect the current state of the gdocs module.</li>
+</ul>
+</div>
     </main>
   </body>
 </html>

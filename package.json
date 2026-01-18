@@ -1,6 +1,6 @@
 {
   "name": "@instago/gdocs",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Module gdocs",
   "main": "index.js",
   "type": "commonjs",

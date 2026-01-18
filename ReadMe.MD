@@ -1,8 +1,8 @@
 # module/gdocs - V8 module
 
-Create, read, and export Google Docs content from within an Instago workflow. This module keeps the surface area small so you can focus on the document you care about without wiring lots of glue.
+Keep Google Docs close to your workflows with a small, focused helper that can read, create, copy, and export documents when you need them.
 
-Pair it with your existing Google OAuth setup and call it wherever a lightweight Docs helper makes a flow easier to read. Learn more about the platform at https://instago.ai.
+Use it wherever a flow needs to touch Docs without extra ceremony. Learn more at https://instago.ai.
 
 ## Technical reference
 
@@ -19,8 +19,8 @@ const gdocs = require('gdocs@latest');
 ```
 
 Configuration:
-- No module-specific env keys are required or optional in `env.json`.
-- OAuth tokens are obtained via `gauth@latest`; ensure it is configured before calling this module.
+- `env.json` defines no required or optional keys for this module.
+- OAuth tokens are obtained via `gauth@latest`; configure it before calling these helpers.
 
 Examples:
 ```js
